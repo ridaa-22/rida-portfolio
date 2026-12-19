@@ -81,20 +81,13 @@ export const projects: Project[] = [
     sourceUrl: GITHUB_URL,
   },
   {
-    title: 'Online Aptitude Test System',
+    title: 'EventSphere',
     summary:
-      'A multi-role ASP.NET Core MVC and SQL Server application with timed test flows and Excel exports.',
-    image: 'https://images.pexels.com/photos/9159001/pexels-photo-9159001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    tags: ['ASP.NET Core', 'MVC', 'SQL Server', 'Excel Export'],
-    sourceUrl: GITHUB_URL,
-  },
-  {
-    title: 'React & ASP.NET Core CRUD Apps',
-    summary:
-      'Integrated dashboards that connect React front ends to ASP.NET Core APIs through Axios, with Framer Motion animations.',
-    image: 'https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    tags: ['React', 'ASP.NET Core', 'Axios', 'Framer Motion'],
-    sourceUrl: GITHUB_URL,
+      'Full-stack MERN event and expo management system featuring authentication, pass management, booth and expo modules, and messaging APIs.',
+    image: 'https://images.pexels.com/photos/35138560/pexels-photo-35138560.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    tags: ['MongoDB', 'Express.js', 'React', 'Node.js'],
+    liveUrl: 'https://event-sphere-project-eko2.vercel.app/',
+    sourceUrl: 'https://github.com/ridaa-22/EventSphereProject',
   },
 ];
 
