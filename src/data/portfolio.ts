@@ -60,7 +60,7 @@ export interface Project {
   image: string;
   tags: string[];
   liveUrl?: string;
-  sourceUrl: string;
+  sourceUrl?: string;
 }
 
 export const projects: Project[] = [
@@ -78,7 +78,7 @@ export const projects: Project[] = [
       'A live e-commerce store for handmade bangles, built on Hostinger with WordPress and WooCommerce and a cash-on-delivery checkout.',
     image: '/images/herpc4.jpg',
     tags: ['WordPress', 'WooCommerce', 'Hostinger'],
-    sourceUrl: GITHUB_URL,
+    liveUrl: 'https://blue-antelope-293074.hostingersite.com/',
   },
   {
     title: 'EventSphere',

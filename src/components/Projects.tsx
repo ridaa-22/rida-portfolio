@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Code2, Rocket } from 'lucide-react';
+import { Code2, ExternalLink } from 'lucide-react';
 import SectionHeading from '@/components/SectionHeading';
 import { fadeUp, stagger } from '@/lib/motion';
 import { projects, type Project } from '@/data/portfolio';
@@ -43,19 +43,21 @@ function ProjectCard({ project }: { project: Project }) {
               rel="noopener noreferrer"
               className="btn-primary px-5 py-2.5"
             >
-              <Rocket size={16} />
-              Live Demo
+              <ExternalLink size={16} />
+              {project.title === 'Naqsh Handicraft Store' ? 'Live Site' : 'Live Demo'}
             </a>
           )}
-          <a
-            href={project.sourceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-secondary px-5 py-2.5"
-          >
-            <Code2 size={16} />
-            Source Code
-          </a>
+          {project.sourceUrl && (
+            <a
+              href={project.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary px-5 py-2.5"
+            >
+              <Code2 size={16} />
+              Source Code
+            </a>
+          )}
         </div>
       </div>
     </motion.article>
